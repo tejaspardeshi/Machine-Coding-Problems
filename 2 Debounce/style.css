@@ -1,0 +1,19 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+.input {
+    font-size: 3rem;
+    padding: 10px;
+}
+
+.input:focus {
+    outline: none;
+    border: 5px solid black;
+}

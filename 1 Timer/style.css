@@ -1,0 +1,27 @@
+.Container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.head-1 {
+    font-size: 3rem;
+}
+
+.para {
+    font-size: 4rem;
+}
+
+.btn-container {
+    display: flex;
+    gap: 2px;
+}
+
+.btn {
+    font-size: 2rem;
+}
+
+.btn:hover {
+    cursor: pointer;
+}
